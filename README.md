@@ -6,7 +6,11 @@ Credit: **Asdale Dynamics, LLC** — beginner-friendly AI education, books, and 
 
 ## What this is
 
-Employees guess what is safe to paste into AI chatbots, and when they guess wrong, employer data leaks, patient or customer confidentiality breaks, and people lose their jobs. This manual gives non-technical workers plain-English guidance on:
+You want to use AI at work, but you're not sure what's safe to paste. So you guess. You ask a coworker. Or you avoid AI entirely — even when it could actually help you.
+
+The problem is that guessing can cost you. When you paste the wrong thing into an AI chatbot, employer data can leak, patient or customer confidentiality can break, and people can lose their jobs.
+
+This manual is written like a friend would explain it: plain English, step by step, never condescending. It gives non-technical workers clear guidance on four things:
 
 - How AI data training works and how to opt out (`docs/data-training-opt-outs.md`)
 - Free vs. enterprise AI accounts and what changes about your data (`docs/free-vs-enterprise-accounts.md`)
@@ -65,6 +69,10 @@ npm test
 
 Print the checklists from any guide page and keep them at your desk. If you cannot check every box, do not paste the text.
 
+## The golden rule
+
+If you would not want to see the text printed on a bulletin board in your office lobby, do not paste it into an AI chatbot. When in doubt, leave it out.
+
 ## Project structure
 
 ```
@@ -83,7 +91,7 @@ ai-privacy-at-work-guide/
 │   ├── data-training-opt-outs.html
 │   ├── free-vs-enterprise-accounts.html
 │   ├── never-paste.html
-│   ├── employer-policy-checklist.html
+│   └── employer-policy-checklist.html
 │   └── style.css
 └── test/                   # Offline automated tests
     └── index.test.js

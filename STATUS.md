@@ -4,16 +4,18 @@
 
 A beginner manual for employees who are unsure what is safe to paste into AI at work, prepared by Asdale Dynamics, LLC. The manual is plain English, step by step, never condescending, local-first, and contains no secrets, API keys, or personal data.
 
+It directly addresses the original goal: employees guess what is safe to paste into AI and risk employer data. This manual gives them clear guidance on data-training opt-outs, free vs. enterprise accounts, what never to paste, checking employer policy, and a printable checklist.
+
 ### Files created
 
 - `idea.md` — STEP 0 idea validation (Problem, Who, Today, Alternatives, Why this wins, VERDICT: BUILD).
-- `README.md` — project overview, credit to Asdale Dynamics, LLC, and a Usage section with copy-paste commands.
+- `README.md` — project overview, warm beginner-friendly tone, credit to Asdale Dynamics, LLC, and a Usage section with copy-paste commands.
 - `LICENSE` — MIT License, copyright line exactly `Copyright (c) 2026 Asdale Dynamics, LLC`.
 - `docs/data-training-opt-outs.md` (3056 words) — how AI data training works and how to opt out in common AI tools.
 - `docs/free-vs-enterprise-accounts.md` (3004 words) — free vs. paid individual vs. enterprise accounts and what changes about your data.
 - `docs/never-paste.md` (3148 words) — the never-paste list, real examples, what to do instead, printable checklist.
 - `docs/employer-policy-checklist.md` (3010 words) — how to find and read your employer's AI policy, what to ask, printable desk checklist.
-- `site/index.html` — homepage linking to all four guides.
+- `site/index.html` — homepage linking to all four guides, with the golden rule.
 - `site/data-training-opt-outs.html` — HTML guide with link to full markdown document.
 - `site/free-vs-enterprise-accounts.html` — HTML guide with link to full markdown document.
 - `site/never-paste.html` — HTML guide with link to full markdown document.
@@ -46,6 +48,7 @@ Serve locally (optional):
 npx serve site
 # or
 python3 -m http.server 8000 --directory site
+# Then visit http://localhost:8000
 ```
 
 Run the offline test suite:
@@ -77,3 +80,4 @@ No build step is required; the docs are markdown and the site is static HTML. No
 - The site is not deployed or hosted; it is intended to be opened locally or statically hosted by Asdale Dynamics, LLC.
 - This guide is education only — not legal or medical advice; it does not replace any employer policy.
 - No CI workflows were added, per requirements (no `.github/workflows` files).
+- Git initialized and committed locally; no remote repository, no push.
