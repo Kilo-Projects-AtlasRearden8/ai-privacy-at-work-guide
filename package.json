@@ -1,0 +1,10 @@
+{
+  "name": "ai-privacy-at-work-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for employees unsure what is safe to paste into AI at work, by Asdale Dynamics, LLC",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
